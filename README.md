@@ -1,8 +1,8 @@
 # Next.js Linktree
 
-A clean, personal links page built with Next.js and deployed on Vercel. Features light/dark mode, animated link cards, and a single file to edit for all your links.
+A clean, personal links page built with Next.js. Features light/dark mode, animated link cards, and a single file to edit for all your links.
 
-![Next.js](https://img.shields.io/badge/Next.js-16-black) ![Vercel](https://img.shields.io/badge/deployed%20on-Vercel-black)
+![Next.js](https://img.shields.io/badge/Next.js-16-black)
 
 ## What to customize
 
@@ -28,21 +28,19 @@ Update your name, tagline, and bio at the top of the file.
 
 ## Deploy
 
-Every `git push` to `main` triggers a redeployment automatically on both platforms.
+Connect your GitHub repository to either platform — they both auto-detect Next.js and redeploy on every `git push` to `main`.
 
-### Vercel (recommended for Next.js)
+### Vercel
 
 1. Fork or clone this repo to your GitHub account
 2. Go to [vercel.com](https://vercel.com) and click **Add New Project**
-3. Import your GitHub repository
-4. Vercel auto-detects Next.js — click **Deploy**
+3. Import your repository and click **Deploy**
 
 ### AWS Amplify
 
 1. Fork or clone this repo to your GitHub account
 2. Go to the [AWS Amplify Console](https://console.aws.amazon.com/amplify) and click **Create new app**
-3. Connect your GitHub repository and select the `main` branch
-4. Amplify auto-detects Next.js — click **Save and deploy**
+3. Connect your repository, select the `main` branch, and click **Save and deploy**
 
 ## Run locally
 
@@ -57,7 +55,6 @@ Open [http://localhost:3000](http://localhost:3000).
 
 - [Next.js 16](https://nextjs.org) — React framework
 - [react-icons](https://react-icons.github.io/react-icons/) — brand icons
-- Deployed on [Vercel](https://vercel.com)
 
 ## License
 
