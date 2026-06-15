@@ -26,14 +26,23 @@ const links = [
 
 Update your name, tagline, and bio at the top of the file.
 
-## Deploy to Vercel
+## Deploy
+
+Every `git push` to `main` triggers a redeployment automatically on both platforms.
+
+### Vercel (recommended for Next.js)
 
 1. Fork or clone this repo to your GitHub account
 2. Go to [vercel.com](https://vercel.com) and click **Add New Project**
 3. Import your GitHub repository
 4. Vercel auto-detects Next.js — click **Deploy**
 
-That's it. Every `git push` to `main` will trigger a redeployment automatically.
+### AWS Amplify
+
+1. Fork or clone this repo to your GitHub account
+2. Go to the [AWS Amplify Console](https://console.aws.amazon.com/amplify) and click **Create new app**
+3. Connect your GitHub repository and select the `main` branch
+4. Amplify auto-detects Next.js — click **Save and deploy**
 
 ## Run locally
 
