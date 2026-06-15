@@ -1,0 +1,151 @@
+.main {
+  position: relative;
+  z-index: 1;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Theme toggle */
+.themeToggle {
+  position: absolute;
+  top: 1.5rem;
+  right: 0;
+  background: var(--toggle-bg);
+  border: 1px solid var(--toggle-border);
+  border-radius: 10px;
+  color: var(--text-muted);
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+.themeToggle:hover {
+  border-color: var(--border-hover);
+  color: var(--text);
+}
+
+/* Avatar */
+.avatarWrap {
+  padding: 3px;
+  border-radius: 50%;
+  background: var(--avatar-bg);
+  margin-bottom: 1.5rem;
+  width: fit-content;
+}
+
+.avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 1.6rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: -0.02em;
+  overflow: hidden;
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Profile text */
+.name {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  margin-bottom: 0.35rem;
+}
+
+.tagline {
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.bio {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.7;
+  max-width: 380px;
+  margin-bottom: 2.5rem;
+}
+
+/* Links */
+.links {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 3rem;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.95rem 1.2rem;
+  text-decoration: none;
+  transition: background 0.18s, border-color 0.18s, transform 0.18s cubic-bezier(0.16,1,0.3,1), box-shadow 0.18s;
+  text-align: left;
+  backdrop-filter: blur(8px);
+}
+.link:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px var(--accent-glow);
+}
+
+.linkLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.linkIcon {
+  color: var(--accent);
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+}
+
+.linkLabel {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.linkDesc {
+  color: var(--text-subtle);
+  font-size: 0.78rem;
+  text-align: right;
+}
+
+/* Footer */
+.footer {
+  color: var(--text-subtle);
+  font-size: 0.78rem;
+}
