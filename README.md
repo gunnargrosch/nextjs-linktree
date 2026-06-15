@@ -49,3 +49,7 @@ Open [http://localhost:3000](http://localhost:3000).
 - [Next.js 16](https://nextjs.org) — React framework
 - [react-icons](https://react-icons.github.io/react-icons/) — brand icons
 - Deployed on [Vercel](https://vercel.com)
+
+## License
+
+MIT — created by [Gunnar Grosch](https://github.com/gunnargrosch)

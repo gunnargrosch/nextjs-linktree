@@ -1,7 +1,8 @@
 {
-  "name": "igdtuw-landing-page",
-  "version": "0.1.0",
-  "private": true,
+  "name": "nextjs-linktree",
+  "version": "1.0.0",
+  "author": "Gunnar Grosch (https://github.com/gunnargrosch)",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "next dev",
